@@ -1,0 +1,69 @@
+.app {
+    position: relative;
+    margin: 80px;
+    padding: 50px;
+    border: 1px solid #dfdfdf;
+    width: 50%;
+    box-shadow: 3px 6px 14px 2px #a0a0a0;
+    border-radius: 10px
+}
+
+.add-btn {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button {
+    background: #eee;
+    color: #333;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.4s;
+    margin-right: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.active {
+
+    background: #2563eb;
+    color: white;
+
+}
+
+.input-form {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+    margin-right: 10px;
+    width: 52%;
+}
+
+.item {
+    padding: 20px 0;
+    border-bottom: 1px solid gray;
+    position: relative;
+}
+select{
+    margin-left: 20px;
+    padding: 5px;
+}
+i {
+    cursor: pointer;
+    position: absolute;
+    top: 30%;
+    right: 5%;
+}
+.point{
+    margin-right: 5px;
+}
+.box-color{
+    position: absolute;
+    top: 50px;
+    right: 50px;
+}
